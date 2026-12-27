@@ -50,3 +50,10 @@ npm run dev    # Starts React app on http://localhost:5173
 - **Security Frontdesk:** `security@visitorpass.com`
 - **Employee / Host:** `employee@visitorpass.com`
 - **Visitor:** `visitor@visitorpass.com`
+
+## Project Links & Demo Video
+- **GitHub Repository:** https://github.com
+- **Demo Video (Google Drive):** https://drive.google.com/drive/folders/1oQUC4sOE3jMY_kuFK-z2A3_p185lHVJ5?usp=sharing
+
+---
+
